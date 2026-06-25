@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langgraph
+faiss-cpu
+sentence-transformers
+pypdf
+fastapi
+uvicorn
+python-dotenv
+openai
